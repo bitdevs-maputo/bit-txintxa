@@ -1,0 +1,21 @@
+{
+    "navegation":{
+        "sellbtc": "Sell BTC",
+        "buybtc": "Buy BTC"
+    },
+     "navlinks": {
+        "howitworks": "How it works",
+        "security": "Security",
+        "gitHub": "GitHub",
+        "sub-title": "P2P and decentralized exchange"
+    },
+    "authbtn":{
+        "login": "Log in",
+        "signup": "Sign up"
+    },
+    "HomePage": {
+        "first": "Trade Bitcoin with no middlemen.",
+        "second": "Full privacy, by default.",
+        "call-atention": "The safest way to buy and sell Bitcoin directly with your trusted network. Retain full custody of your funds through end-to-end encrypted transactions no accounts, no censorship."
+    }
+}
